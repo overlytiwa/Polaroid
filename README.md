@@ -6,6 +6,8 @@ A local-first vintage camera and photographic scrapbook using the original React
 
 **How the preview stays responsive:** The app can lower the resolution of the live filter preview when the GPU is slow, while keeping the captured photo at full resolution.
 
+![Polaroid portfolio preview](https://raw.githubusercontent.com/overlytiwa/portfolio/main/public/projects/polaroid/cover.svg)
+
 ## Photography
 
 Switch front/rear cameras, swipe to change filters, adjust intensity, mute the original shutter sound, and import photographs. Captures save directly to the gallery while the camera stays ready for another shot. A capture taken for a layout fills the selected slot and returns to the editor. The front preview and capture use matching mirroring. Captures use source-camera resolution, cropped to match the viewfinder, rather than saving the small preview canvas. Desktop access is supported without a decorative loading delay. Dialogs stay centered on mobile, with tall content scrolling inside the viewport.
