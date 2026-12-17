@@ -1,6 +1,10 @@
 # Polaroid
 
+[Try the web app](https://polaroid-orcin.vercel.app)
+
 A local-first vintage camera and photographic scrapbook using the original React, TypeScript and Vite stack. The initial screen is the camera; filters, adjustments, the gallery and optional layouts open from compact controls. There is no landing page or mandatory layout selection.
+
+**How the preview stays responsive:** The app can lower the resolution of the live filter preview when the GPU is slow, while keeping the captured photo at full resolution.
 
 ## Photography
 
